@@ -1,27 +1,20 @@
 from linked_list import LinkedList
 
 if __name__ == "__main__":
-    """
-    Use this file to create a LinkedList instance and perform operations 
-    like insertion, recursion-based sum, search, and reverse.
-    """
+    linked_list = LinkedList()
+    ids = [101, 202, 303, 404]
 
-    # TODO: 1) Create a LinkedList instance
-    
+    for employee_id in ids:
+        linked_list.insert_at_end(employee_id)
 
-    # TODO: 2) Insert some sample data using insert_at_front or insert_at_end
-    
-    # TODO: 3) Display the list to verify insertion
-    
+    print("Initial employee IDs:")
+    linked_list.display()
+    print(f"Sum of IDs: {linked_list.recursive_sum()}")
 
-    # TODO: 4) Call recursive_sum and print the result
-    
+    target_id = 303
+    result = "found" if linked_list.recursive_search(target_id) else "not found"
+    print(f"ID {target_id} was {result}.")
 
-    # TODO: 5) Call recursive_search with a target and print result
-    
-
-    # TODO: 6) Call recursive_reverse, then display the reversed list
-    
-
-
-# 
+    linked_list.recursive_reverse()
+    print("Employee IDs after reversing:")
+    linked_list.display()
