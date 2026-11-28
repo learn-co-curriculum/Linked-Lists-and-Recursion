@@ -86,3 +86,21 @@ By focusing on **linked lists** (for dynamic insertion/deletion) and **recursion
 ## Submission
 Once the lab is complete, all tests are passing, and you've pushed the completed code to 
 your forked repo on GitHub, submit your GitHub repo through Canvas using CodeGrade.
+
+## Run the Example
+
+Run the sample application from the repository root:
+
+```bash
+python main.py
+```
+
+The program creates a linked list of employee IDs, prints the list and its sum,
+searches for ID `303`, then reverses the list in place and prints it again. The
+sum, search, and reverse operations use recursion.
+
+Run the tests with:
+
+```bash
+python -m unittest
+```
